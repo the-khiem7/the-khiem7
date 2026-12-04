@@ -49,100 +49,95 @@
 
 # Project Portfolio
 
-## 🏆 Hackathon Projects
+## 🏆 Hackathon
 
-- 📡 **[SignalScout](https://github.com/VectorisLabs/SignalScout)** (🥈 **Runner-up**) - Evidence-first multi-agent early-warning system that connects scattered corporate-restructuring signals into one auditable risk story with traceable citations, temporal replay, and deterministic scoring on Amazon Bedrock AgentCore with Strands SDK, Langfuse-driven self-correction, and TinyFish/Apify evidence collection. Built and **won Runner-up** for **2026** **Agentic AI Build Week (AABW) Hackathon**.
-- 🏡 **[CozyHome](https://github.com/the-khiem7/COZYHOME_NaverHackathon2025)** - Student life management hub delivered as a Chrome new-tab experience, built for **Naver Hackathon 2025**.
-- 🍱 **[OrderLens](https://github.com/mindforge-labs/LotusHack26_OrderLensV2)** ([Devpost](https://devpost.com/software/orderlens)) - AI-powered tray verification system that compares POS orders with tray images using Gemini Vision to catch missing, extra, or incorrect items before handoff. Built for **LotusHacks x HackHarvard x GenAI Fund Vietnam Hackathon**.
-- 📄 **[Finova AI](https://github.com/mindforge-labs/FinovaAI)** ([Devpost](https://devpost.com/software/finova-ai)) - AI-powered loan document intake and verification platform that processes ID cards, payslips, and bank statements with OpenCV, PaddleOCR, and structured extraction before a human review step. Built for **QWEN AI BUILD DAY**.
-- 🎯 **[TalentSync](https://github.com/Vectoris-MHK/TalentSync)** - AI-powered job recommendation platform that transforms a standard MERN job portal with MongoDB Atlas Vector Search and multi-stage aggregation pipelines, delivering personalized, semantic job matching through hybrid content-based and collaborative filtering. Built for **Mongo Hackathon 2026**.
-- 🧠 **[EnterpriseIQ](https://github.com/the-khiem7/EnterpriseIQ)** ([Devpost](https://devpost.com/software/tbd-5s02ov)) - GraphRAG platform that turns siloed enterprise documents into a queryable "Company Brain" using Amazon Aurora PostgreSQL (pgvector + pgRouting) and OpenAI for multi-hop reasoning with auditable, cited answers. Built for **H0: Hack the Zero Stack with Vercel v0 and AWS Databases**.
+- 📡 **[SignalScout](https://github.com/VectorisLabs/SignalScout)** (🥈 **Runner-up**) - Joins scattered signs of corporate restructuring, such as layoffs, a cancelled debt exchange or a CFO exit, into one auditable risk story so analysts see the warning before the filings do. Built and **won Runner-up** for **2026** **Agentic AI Build Week (AABW) Hackathon**.
+- 🍱 **[OrderLens](https://github.com/mindforge-labs/OrderLens)** ([Devpost](https://devpost.com/software/orderlens)) - Lets a restaurant cashier photograph a packed tray and see in seconds whether it matches the POS order, so a wrong or missing item is caught before the customer leaves. Built for **LotusHacks x HackHarvard x GenAI Fund Vietnam Hackathon**.
+- 📄 **[Finova AI](https://github.com/mindforge-labs/FinovaAI)** ([Devpost](https://devpost.com/software/finova-ai)) - Turns the ID cards, payslips and bank statements a lender receives into clean, checked data, so financial teams review loan and KYC files faster and with fewer errors. Built for **QWEN AI BUILD DAY**.
+- 🧠 **[EnterpriseIQ](https://github.com/the-khiem7/EnterpriseIQ)** ([Devpost](https://devpost.com/software/tbd-5s02ov)) - Turns scattered company documents into one AI-ready knowledge base that answers multi-step questions with explainable, auditable results. Built for **H0: Hack the Zero Stack with Vercel v0 and AWS Databases**.
+- 🎯 **[TalentSync](https://github.com/VectorisLabs/TalentSync)** - A job portal that aims to recommend the right jobs to applicants and the right candidates to recruiters, using profiles and resumes. Built for **Mongo Hackathon 2026**.
+- 🏡 **[CozyHome](https://github.com/the-khiem7/COZYHOME_NaverHackathon2025)** - Gives students one new-tab page that brings together study plans, health habits and spending, so they stay balanced without juggling apps. Built for **Naver Hackathon 2025**.
 
-## ☁️ AWS First Cloud AI Journey Projects
+## 🧬 Agentic
 
-- 📝 **[Hugo Documentation Template](https://github.com/the-khiem7/fcaj-hugo-devcontainer)** - Bilingual (EN/VI) Hugo documentation template with a fully reproducible Dev Container environment, pre-configured with diagram generation (Python `diagrams` library), OCR, image optimization tooling, and automated CI/CD to GitHub Pages.
-- 🚕 **[Manhattan DataWays](https://danielleit241.github.io/aws-workshops/proposal/)** - Event-driven serverless data platform on AWS for cleaning, warehousing, and visualizing Yellow Cab trip data with S3, Step Functions, Lambda, Glue DataBrew, Redshift, Athena, and QuickSight.
-- 📊 **[AWS ClickStream Analytic](https://github.com/SBW-Cloudworks)** - Batch clickstream analytics pipeline on AWS, transforming frontend event data from S3 into a PostgreSQL warehouse with Lambda, EventBridge, and R Shiny dashboards.
-- 🧠 **[AWS-KnowledgeZone](https://github.com/the-khiem7/AWS-KnowledgeZone)** - 50+ pre-configured AWS MCP Servers for AI-powered coding assistants, providing standardized AWS service access across VS Code, Kilo, Kiro, and OpenCode with drop-in-ready configuration files managed through Astral uv.
-- 🔐 **[AWS SCP Workshop](https://github.com/the-khiem7/aws-scp-workshop)** - Hands-on workshop for AWS Organizations SCPs with guardrails, copy-paste policies, and multi-account governance verification workflows.
+- 🧩 **[AgentWorks](https://github.com/the-khiem7/AgentWorks)** - Lets one agent act as business analyst, project manager, architect, developer and tester, so a project gets a workflow shaped to what it needs.
+- 🔁 **[agentify](https://github.com/the-khiem7/agentify)** - Lets a developer write coding-agent rules once and have every agent, Claude Code, Codex, Gemini CLI and Kiro, start from the same instructions.
+- 🎛️ **[AgentMindStudio](https://github.com/the-khiem7/AgentMindStudio)** - A local desktop app that finds, compares and synchronises MCP servers, skills and instructions across your AI coding clients, so you set them up once.
+- ⚡ **[vLLM High-level Understanding](https://github.com/the-khiem7/vllm-highlevel-understanding)** - Two slide decks that explain in plain language how an AI server answers many more people with the same GPU, one told as a restaurant and one as a hotel.
+
+## ☁️ Cloud Engineering
+
+- 🚕 **[Manhattan DataWays](https://github.com/danielleit241/aws-workshops)** ([Proposal](https://danielleit241.github.io/aws-workshops/proposal/)) - This workshop shows how to build an automated cloud data pipeline that cleans raw taxi trip data, stores it for analysis and turns it into dashboards for managers. • [Glue ETL](https://github.com/the-khiem7/Manhattan_DataWays.GlueETL)
+- 📊 **[ClickStream Analytics](https://github.com/SBW-Cloudworks/.github)** - Helps an online shop see where shoppers give up: every click in the storefront is collected, cleaned and loaded hourly into a warehouse, so the shop team reads shopper behaviour on dashboards instead of guessing. • [Web App](https://github.com/SBW-Cloudworks/ClickSteam.NextJS) • [Lambda](https://github.com/SBW-Cloudworks/ClickStream.Lambda) • [LocalStack & Terraform](https://github.com/SBW-Cloudworks/ClickStream.LocalStack-Terraform)
+- 🥊 **[AWSStickFight](https://github.com/VelJG/AWSStickFight)** - A two-player stickman fighting game with best-of-three rounds, special moves and a lobby where friends can play on one screen or use a remote controller.
+- 🎤 **[AIoAWS](https://github.com/the-khiem7/AIoAWS)** - An agent-driven factory that produces a 20-minute talk on retrieval-augmented AI on AWS, a slide deck with checked AWS claims and a bilingual speaking script.
+- 📓 **[AWS First Cloud Journey](https://github.com/the-khiem7/AWS.FirstCloudJourney)** - A personal internship journal that records what the author learned and built during the AWS First Cloud Journey programme.
+- 📝 **[Hugo Documentation Template](https://github.com/the-khiem7/fcaj-hugo-devcontainer)** - Gives authors a ready bilingual documentation site with a ready editing environment, used here for a ZimaOS home-lab guide.
 - 📋 **[Your First AWS Cert](https://github.com/the-khiem7/your-first-aws-cert)** - 15-step visual guide to register and schedule any AWS Certification exam via Pearson VUE, with annotated screenshots and a pre-submission checklist.
 
-## 🧬 AI Agent Engineering
+## 🧠 Context Engineering
 
-- 🏗️ **[AgentForge Workshop](https://github.com/the-khiem7/AgentForge_Workshop)** - Vibe-coding production AI agents on Amazon Bedrock AgentCore using Kiro IDE with memory, gateways, observability, Cedar policies, and zero-code harness.
-- 🧪 **[Amazon Bedrock AgentCore](https://github.com/the-khiem7/Amazon-Bedrock-AgentCore)** - 8-lab workshop for production AI agents on Amazon Bedrock AgentCore - memory, gateways, Cognito auth, Cedar policies, and zero-code harness. • [Hands-on Lab](https://github.com/the-khiem7/Amazon-Bedrock-AgentCore-Handon) - Schema-first Customer Support agent with Strands SDK, MCP Streamable HTTP tools, persistent memory, and one-command CDK deployment.
-- 📊 **[AWS MarTech MultiAgent](https://github.com/the-khiem7/AWS-MarTech-MultiAgent)** - Multi-agent system where AI agents orchestrate marketing campaigns across Databricks, CleverTap, and TalonOne using AWS AgentCore, A2A communication, and the Strands framework.
-- 🔍 **[MongoDB Semantic Search Workshop](https://github.com/the-khiem7/MongoDB-SemanticSearch-Workshop)** - Hands-on workshop for building semantic search and recommendation systems using MongoDB Atlas Vector Search, $vectorSearch pipelines, filtering, and scoring.
+- 🕸️ **[skillmesh](https://github.com/the-khiem7/skillmesh)** - Keeps each agent skill in its own repository and makes it visible to every coding agent on the machine, so one edit reaches all of them.
+- 🗺️ **[AWSketch](https://github.com/the-khiem7/AWSketch)** - Ask your agent for an AWS architecture diagram and get one interactive page with official AWS icons, flows you can walk arrow by arrow and a card that explains each component.
+- 📐 **[aws-adr](https://github.com/the-khiem7/aws-adr)** - An agent skill that teaches AI coding agents to record why an architecture decision was made, in the AWS Prescriptive Guidance format, and to keep those records current.
+- 🧠 **[AWS-KnowledgeZone](https://github.com/the-khiem7/AWS-KnowledgeZone)** - A ready-to-use collection of more than 50 AWS MCP server configurations, so an AI coding assistant can reach AWS services without hand-editing settings.
+- 📚 **[Baselinedocs](https://github.com/the-khiem7/Baselinedocs-Skills)** - A family of agent skills that gives AI coding agents lasting project memory, so work can pause and resume cleanly with decisions and status written down.
+- ✍️ **[commit-composer](https://github.com/the-khiem7/commit-composer)** - Lets an agent sort a messy working tree into a clean series of commits, each with one purpose and a title that says it.
+- 🪶 **[Chronicle Composer](https://github.com/the-khiem7/chronicle-composer)** - Turns a messy working tree into a clean series of commits that tells the story of a project, so history is easy to read, review and revert.
+- 🚪 **[frontdoor](https://github.com/the-khiem7/frontdoor)** - Lets an agent give a repository a front door worth opening, with a picture-led README, light and dark illustrations and a landing page.
+- 🏭 **[skill-foundry](https://github.com/the-khiem7/skill-foundry)** - Stop hand-building agent-skill repositories. Answer five questions and get one with tests, release scripts, rules, a formatter and CI already running.
+- 🎞️ **[SlideMotions](https://github.com/the-khiem7/slide-motions)** - Helps people ask an agent for a presentation deck whose slides animate at real speed while they talk, instead of appearing as finished stills.
 
-## 🐍 SnakeAid - Snakebite Incident Emergency Response Ecosystem
+## 🎯 Productivity
+
+- 👁️ **[IRYS](https://github.com/the-khiem7/IRYS-desktop)** - An eye-care companion that reminds people every 30 minutes to look far away for 30 seconds, so the tired, dry end of a screen day is prevented rather than endured.
+- 🖥️ **[Remotune](https://github.com/the-khiem7/Remotune)** - Makes a Windows PC feel faster to use over Chrome Remote Desktop and puts every setting back when the session ends.
+- 🌐 **[AWStudio](https://github.com/the-khiem7/awstudio)** - Gives a local AWS emulator the look and feel of the AWS Management Console, so developers can explore and test cloud work on their own machine.
+- 🚢 **[ChatCargo](https://github.com/the-khiem7/ChatCargo)** - Lets people save a ChatGPT conversation as a faithful local Markdown archive, with no server in between, so their chats stay theirs. • [ChatCargo Skills](https://github.com/the-khiem7/ChatCargoSkills)
+- 🐧 **[PenguinSpace](https://github.com/the-khiem7/PenguinSpace)** - Helps developers win back disk space eaten by their Linux subsystems and container storage on Windows, quickly and safely. • [PenguinSpace Studio](https://github.com/the-khiem7/PenguinSpaceStudio)
+- 🧭 **[GitCompass](https://github.com/the-khiem7/GitCompass)** - Makes sure every Git repository on a developer's machine is used with the right account and credentials, so work never goes out under the wrong identity.
+- 🏠 **[Homeware](https://github.com/the-khiem7/Homeware)** - A registry of step-by-step guides that let developers install their tools on a locked-down Windows machine without administrator rights.
+- ⏱️ **[RedMy](https://github.com/the-khiem7/RedMy)** - Drafts a person's daily time entries per issue from their own commit history and logs them only after they approve the exact table, so official work-hour records stay correct without the weekly chore.
+- 📘 **[wsd](https://github.com/the-khiem7/wsd)** - Turns a workshop into a ready-to-publish bilingual English and Vietnamese documentation site automatically, saving hours of copying and translating.
+
+## ♾️ DevOps & SysOps
+
+- 📦 **[docker-zero](https://github.com/the-khiem7/docker-zero)** - Gives people on locked-down Windows work laptops a working container setup, with a screen to manage it, and no admin rights, paid licence or terminal needed.
+- 🐧 **[Zima Homelab](https://github.com/the-khiem7/MyHomeLab.ZimaOS)** - Documents how to set up and run a personal homelab, so self-hosting at home is repeatable and safe to expose.
+- 🐳 **[Jenkins Docker Builder](https://github.com/the-khiem7/jenkins-docker-builder)** - Gives teams a build server that can already build and push containers, plus a guide to exposing it safely.
+- 🐧 **[Archlinux Endeavour Bootstrap](https://github.com/the-khiem7/archlinux-endeavour-bootstrap)** - A script that sets up a fresh EndeavourOS or Arch Linux machine in guided phases, so a new install becomes a ready workstation quickly.
+
+## 🛠️ Software Engineering
 
 ![SnakeAidBanner](banner/SnakeAidBanner.png)
 
-AI-powered emergency snakebite response ecosystem connecting victims, rescuers, snake experts, and healthcare facilities through coordinated rescue operations, expert consultation, AI-assisted snake identification, and evolving knowledge systems.
-***Built at the intersection of software engineering, infrastructure, and applied AI.***
+- 🐍 **[SnakeAid](https://github.com/Snake-AID/SnakeAid.Docs)** - Helps snakebite victims get first-aid guidance, snake identification and rescue help quickly, and gives operators, experts and administrators one coordination centre. • [Frontend](https://github.com/Snake-AID/SnakeAid.Frontend) • [Backend](https://github.com/Snake-AID/SnakeAid.Backend) • [Mobile](https://github.com/Snake-AID/SnakeAid.Mobile) • [Computer Vision](https://github.com/Snake-AID/SnakeAI.ComputerVision) • [Inference Service](https://github.com/Snake-AID/SnakeAI.InferenceService) • [Linux On-Premises Operations](https://github.com/the-khiem7/MyHomeLab.ZimaOS) • [Disaster-Aware Hybrid Architecture](https://github.com/the-khiem7/SnakeAid.AmazonECS)
+- 🛍️ **[AlohaMarket](https://github.com/AlohaMarket/AlohaMarket.Aspire)** - The backend of a marketplace where buyers and sellers find each other, list and book services, chat and pay, with each business capability able to change on its own. • [Web App](https://github.com/AlohaMarket/AlohaMarket.ReactJS)
+- 🎓 **[MentorX](https://github.com/nguyendinhthanhh/mentorx-be)** - Connects people who need help with approved mentors and carries the whole deal, from proposal and contract to protected payment and review. • [Frontend](https://github.com/nguyendinhthanhh/mentorx-fe)
+- 💻 **[Bit Learning](https://github.com/Bit-Learning/bit-learning-fe)** - Lets students learn coding online and lets instructors and staff manage courses and learners. • [Backend](https://github.com/Bit-Learning/bit-learning-be) • [Mobile](https://github.com/Bit-Learning/bit-learning-mb)
+- 🚇 **[HCMURS Metro](https://github.com/hcmurs/metro-app)** - Buy a metro ticket, show a QR code and walk through the gate, all from one phone app that station staff also use to scan tickets. • [Backend](https://github.com/hcmurs/metro-be)
+- 📱 **[CellphoneZ](https://github.com/FirstAndroidJourney/CellphoneZ)** - Lets shoppers browse phones, laptops, tablets and accessories on their own phone, fill a cart and pay on delivery or online, while admins keep the catalog, brands and orders up to date.
+- 🤖 **[Android Playground PRM392](https://github.com/the-khiem7/AndroidPlayground.PRM392)** - A showcase Android app that gathers the exercises of 14 course labs, each opened from a single launcher.
 
-**Explore the ecosystem**
-[Frontend](https://github.com/Snake-AID/SnakeAid.Frontend) • [Backend](https://github.com/Snake-AID/SnakeAid.Backend) • [Mobile](https://github.com/Snake-AID/SnakeAid.Mobile) • [Computer Vision](https://github.com/Snake-AID/SnakeAI.ComputerVision) • [Inference Service](https://github.com/Snake-AID/SnakeAI.InferenceService) • [Linux On-Premises Operations](https://github.com/the-khiem7/MyHomeLab.ZimaOS) • [Disaster-Aware Hybrid Architecture](https://github.com/the-khiem7/SnakeAid.AmazonECS) • [RAG Engineering]()
+## 🏫 AWS Workshops
 
-## ♾️ DevOps & Site Reliability
+- 🏗️ **[AgentForge Workshop](https://github.com/the-khiem7/AgentForge_Workshop)** - A bilingual hands-on workshop that teaches builders to vibe-code production AI agents with memory, gateways, observability and policy control, using an AI coding IDE and a managed agent runtime.
+- 🧪 **[Bedrock AgentCore Workshop](https://github.com/the-khiem7/Amazon-Bedrock-AgentCore)** - A bilingual eight-lab workshop that teaches builders to run production AI agents, with memory, gateways, sign-in, access policies and a zero-code harness. • [Hands-on Lab](https://github.com/the-khiem7/Amazon-Bedrock-AgentCore-Handon) - Schema-first Customer Support agent with Strands SDK, MCP Streamable HTTP tools, persistent memory, and one-command CDK deployment.
+- 🔐 **[AWS SCP Workshop](https://github.com/the-khiem7/aws-scp-workshop)** - A hands-on workshop that teaches cloud teams to set guardrails across many AWS accounts, with copy-paste policies and steps that verify each guardrail works.
+- 🏞️ **[Agentic Lakehouse Workshop](https://github.com/the-khiem7/AgenticLakehouse_Workshop)** - A bilingual workshop that guides data teams step by step through building an analytics-ready lakehouse on AWS that AI agents can query.
+- 🧊 **[S3 Table Analytics Workshop](https://github.com/the-khiem7/S3TableAnalytics_Workshop)** - A bilingual hands-on workshop that teaches data teams how to build, query, maintain and visualise an analytics data lake on AWS, step by step.
+- 📊 **[AWS MarTech MultiAgent](https://github.com/the-khiem7/AWS-MarTech-MultiAgent)** - A multi-agent platform where AI agents run marketing campaigns across several data and customer-engagement tools, with a bilingual workshop guide.
 
-- 🐧 **[Zima Linux Homelab](https://github.com/the-khiem7/MyHomeLab.ZimaOS)** - Personal ZimaOS homelab for containers, reverse proxies, tunnels, and self-hosted services.
-- 🐳 **[Jenkins Docker Builder](https://github.com/the-khiem7/jenkins-docker-builder)** - Practical guide to running Jenkins with Docker, covering Docker-in-Docker builds and secure deployments behind an Nginx reverse proxy in a self-hosted environment.
+## 📖 Knowledge
 
-## 🎯 Productivity Tools
+- 🔍 **[MongoDB Semantic Search Workshop](https://github.com/the-khiem7/MongoDB-SemanticSearch-Workshop)** - Teaches learners to build search that finds meaning instead of keywords, step by step from an empty account.
+- 🗂️ **[kai-artifact](https://github.com/the-khiem7/kai-artifact)** - A personal registry of research notes and reports, each published as its own page with a link anyone can open.
+- 🚀 **[Northflank Deployment](https://github.com/the-khiem7/northflank-deployment)** - A guide that shows how to deploy a container on Northflank and watch it run, in English and Vietnamese.
 
-- 📈 **[SheetFlow](https://github.com/the-khiem7/SheetFlow)** - A structured Google Apps Script system that turns Google Sheets into a lightweight backlog management, task tracking, and daily reporting tool with automated sorting, grouping, and report generation.
-- 🐧 **[PenguinSpace Desktop](https://github.com/the-khiem7/PenguinSpace)** - Desktop tool that helps developers reclaim disk space eaten by WSL distros and Docker storage on Windows.
-
-## 🔌 Browser Extensions
-
-- 🚢 **[ChatCargo](https://github.com/the-khiem7/ChatCargo)** - Privacy-first browser extension that exports AI chat conversations (ChatGPT, Gemini) into structured, lossless Markdown archives locally.
-- 📖 **[ChatCargo Skills](https://github.com/the-khiem7/ChatCargoSkills)** - Agent skill pack (Skills.sh) that transforms raw ChatCargo exports into polished, bilingual Hugo workshop documentation.
-
-## 🐧 Linux
-
-- 🐧 **[Archlinux Endeavour Bootstrap](https://github.com/the-khiem7/archlinux-endeavour-bootstrap)** - Bootstrap script for setting up EndeavourOS and Arch Linux with optional interactive TUI setup phases.
-
-## 👁️ Computer Vision & ML
-
-- 🐍 **[Snake AI Detection Training](link)** - End-to-end training pipeline for snake detection, from dataset management with Roboflow to YOLOv12 experiments tracked with ClearML.
-- ⚡ **[Snake AI Inference Service](https://github.com/Snake-AID/SnakeAI.ModelEndpoint)** - Containerized inference service exposing trained YOLO models via FastAPI for fast and reliable snake identification.
-
-## 🛍️ Service Platforms
-
-- 🛍️ **[AlohaMarket](https://github.com/AlohaMarket/AlohaMarket.Aspire)** - **Cloud-native service marketplace built in microservices architecture with .NET Aspire and Kafka.**
-- 🎓 **[MentorX](https://github.com/nguyendinhthanhh/mentorx-be)** - **Spring Boot** modular monolith for a mentor marketplace with job and proposal workflows, escrow-based wallet operations, real-time messaging, dual payment and identity verification, AI features, and full admin moderation.
-- 🛠️ **[EzyFix](https://github.com/EzyFixApp)** - AI-assisted home repair platform with transparent workflows, secure payments, and standardized service operations.
-- 🌸 **[Flower Shop WPF](https://github.com/the-khiem7/FlowerShop.WPF)** - WPF desktop management system for flower shop operations including authentication, catalog, inventory, orders, and reporting.
-- 🎹 **[TTK Piano Center](https://github.com/the-khiem7/TTK_Piano_Center.JSP)** - Java JSP course management system for piano classes, enrollments, carts, and administrative operations.
-
-## 📱 Mobile Apps & Android
-
-- 🐍 **[Snake Aid Mobile](https://github.com/Snake-AID/SnakeAid.Mobile)** - **Companion mobile app for the SnakeAid platform, allowing patients, rescuers, and experts to send SOS signals, track rescue operations, and identify snakes with AI.**
-- 📱 **[CellphoneZ](https://github.com/FirstAndroidJourney/CellphoneZ)** - Flutter marketplace app for browsing products, managing carts, and paying with COD or VNPay.
-- 🤖 **[Android Playground PRM392](https://github.com/the-khiem7/AndroidPlayground.PRM392)** - Multi-module Android showcase app covering layouts, CRUD, Room, Retrofit, Firebase Auth, notifications, and maps.
-
-## 🏢 Business & Operations Systems
-
-- 🧾 **[Claim Request System](https://github.com/ClaimRequestSystem/ClaimRequestSystem.ASPNET)** - Enterprise overtime claim system with approval workflows, finance processing, reminders, and reporting.
-- 🚗 **[EvoCare](https://github.com/EvoCareSolution)** - EV service center management system supporting operational workflows and maintenance tracking.
-- 🐟 **[Feng Shui Koi Consulting](https://github.com/FSK-Consultant/FengShuiKoi.aspnet)** - ASP.NET consulting platform for feng shui koi recommendations and business workflows.
-
-## 🩺 Healthcare Platforms
-
-- 🩸 **VitaFlow** - Blood donation support platform for donor and recipient coordination, request management, inventory tracking, and public awareness.
-
-## 🤖 AI-Driven Development Life Cycle
-
-- 🪶 **[Chronicle Composer](https://github.com/the-khiem7/chronicle-composer.git)** - A Git commit composition workflow that turns messy changes into clean, logical commit history that tells the story of a project's development.
-- 📚 **[Baselinedocs Skills](https://github.com/the-khiem7/Baselinedocs-Skills)** - A family of 15 declarative AI-agent skills for creating, syncing, resuming, auditing, and maintaining structured baseline documentation packs that serve as operational memory across development sessions. Organized into five workflow families — **Init**, **Sync**, **Resume**, **Audit**, and **Maintain** — enabling AI agents to pick up where they left off, reconcile documentation drift, and preserve project context across long-running or resumed development workflows.
-- 🎯 **[AWS AI-DLC](https://github.com/the-khiem7/aws-aidlc)** - Structured, adaptive software development workflow for AI coding agents, guiding them from raw idea to working, tested code through Inception, Construction, and Operations phases with a full audit trail.
-- 🔌 **[Codex AWS Plugin](https://github.com/the-khiem7/codex-aws-plugin)** - Three-step Codex Desktop guide to register the aws/agent-toolkit-for-aws marketplace and install AWS Core, AI Agents, Data Analytics, and DevOps plugins.
-
-## 🎮 Unity Games
+## 🎮 Unity Engineer
 
 - ⚔️ **[Samurai Fukusho](https://github.com/the-khiem7/Samurai_Fukusho)** - 2D Unity dungeon crawler featuring combat, exploration, character progression, and dark fantasy storytelling.
-- 🪨 **[Stone Age World Platformer](https://github.com/the-khiem7/Stone_Age_World_Platformer.Unity)** - Unity 6 2D platformer study project exploring physics, level design, stone-age themed visuals, and URP rendering.
+- 🪨 **[Stone Age World Platformer](https://github.com/the-khiem7/Stone_Age_World_Platformer.Unity)** - A small 2D platform game where a caveman runs and jumps through mountains, trees and fruit, built to learn how platformers feel and work.
 
 ---
 
